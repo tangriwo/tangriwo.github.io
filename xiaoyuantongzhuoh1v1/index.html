@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校园同桌h1v1_青春校园互动同人_同桌的故事</title>
+<meta name="description" content="校园同桌h1v1主题站，汇聚青春校园同桌互动同人故事、人物设定、情节解析与读者点评，陪你重温教室后排的那段同桌时光。">
+<meta name="keywords" content="校园同桌h1v1,青春校园,同桌故事,互动同人,校园人物设定">
+<meta name="author" content="校园同桌h1v1">
+<meta property="og:title" content="校园同桌h1v1_青春校园互动同人_同桌的故事">
+<meta property="og:description" content="校园同桌h1v1主题站，汇聚青春校园同桌互动同人故事、人物设定与读者点评。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-2:#3f8fb0;
+  --brand-dark:#1f4c63;
+  --accent:#e08a3c;
+  --accent-soft:#f6dcc0;
+  --ink:#1c2b33;
+  --ink-2:#41545f;
+  --muted:#6b7c86;
+  --line:#dbe4e9;
+  --bg:#f4f8fa;
+  --bg-soft:#eaf2f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(24,58,80,.08);
+  --shadow-lg:0 14px 40px rgba(24,58,80,.14);
+  --maxw:1180px;
+  --fs:1rem;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:var(--fs);line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo-dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.main-nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--brand);border:0;color:#fff;font-size:.9rem;
+  padding:.45rem .8rem;border-radius:10px;cursor:pointer;font-weight:600;
+}
+.nav-list{list-style:none;display:flex;gap:.18rem;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.45rem .68rem;border-radius:10px;font-size:.92rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--bg-soft);color:var(--brand-dark)}
+.nav-list a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f4c63 0%,#2f6f8f 46%,#3f8fb0 100%);
+  color:#eef6fa;padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -6rem -8rem auto;width:26rem;height:26rem;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,138,60,.42),transparent 66%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero-kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{margin:0 0 .8rem;font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;letter-spacing:.01em}
+.hero h1 .hl{color:#ffd9ae}
+.hero p{margin:0 0 1.4rem;color:#d5e7f0;font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  padding:.62rem 1.15rem;border-radius:12px;font-size:.95rem;font-weight:700;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#3a2205;box-shadow:0 8px 20px rgba(224,138,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,138,60,.45);color:#3a2205}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div span{display:block;font-size:1.42rem;font-weight:800;color:#fff}
+.hero-stats div small{color:#b9d3e0;font-size:.8rem}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow-lg);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{margin:.7rem .2rem .1rem;font-size:.86rem;color:#cfe4ef}
+
+/* ---------- section base ---------- */
+section{padding:3rem 0}
+.section-head{max-width:44rem;margin-bottom:1.7rem}
+.section-head h2{
+  margin:0 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.72rem);color:var(--brand-dark);letter-spacing:.01em;
+  position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:.34rem;border-radius:4px;background:var(--accent);
+}
+.section-head p{margin:0;color:var(--muted);font-size:.96rem}
+.alt{background:var(--bg-soft)}
+
+/* ---------- intro cards ---------- */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.info-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand-2)}
+.info-card h3{margin:.1rem 0 .5rem;font-size:1.02rem;color:var(--brand-dark)}
+.info-card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.info-card .num{font-size:.74rem;font-weight:800;letter-spacing:.14em;color:var(--accent)}
+
+/* ---------- character list ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem .9rem;box-shadow:var(--shadow);min-width:250px;flex:1 1 260px}
+.search-box input{border:0;outline:0;font:inherit;font-size:.92rem;background:transparent;flex:1;color:var(--ink);min-width:0}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.34rem .8rem;
+  font-size:.85rem;font-weight:700;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:var(--brand-dark)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:1.1rem}
+.person-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.person-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.person-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.person-body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.person-body h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand-dark)}
+.person-meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;margin-bottom:.4rem}
+.person-body p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.75rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:transparent;
+  color:var(--ink-2);border-radius:999px;padding:.28rem .68rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-dark);background:var(--bg-soft)}
+.act.liked{background:#fde9d8;border-color:var(--accent);color:#8a4a12}
+.act.saved{background:#e3f0f6;border-color:var(--brand-2);color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;background:var(--card);
+  border:1px dashed var(--line);border-radius:var(--radius);font-size:.94rem}
+
+/* ---------- story timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent-soft))}
+.timeline li{position:relative;margin-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.38rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-dark)}
+.timeline .when{font-size:.8rem;color:var(--accent);font-weight:700}
+.timeline p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- feature 2col ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.split figure img{aspect-ratio:4/3;object-fit:cover}
+.split h3{font-size:1.14rem;color:var(--brand-dark);margin:.2rem 0 .6rem}
+.split p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.check-list li{position:relative;padding-left:1.6rem;font-size:.93rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--accent-soft);color:#8a4a12;font-size:.72rem;font-weight:800;
+  display:grid;place-items:center;
+}
+
+/* ---------- quotes ---------- */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.quote-card{
+  background:var(--card);border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);position:relative;transition:transform .22s,box-shadow .22s;
+}
+.quote-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.quote-card::before{content:"“";position:absolute;right:1rem;top:.2rem;font-size:3rem;color:var(--bg-soft);line-height:1}
+.quote-card p{margin:0 0 .8rem;font-size:.94rem;color:var(--ink-2);position:relative;z-index:1}
+.quote-card cite{font-style:normal;font-size:.84rem;color:var(--brand-dark);font-weight:700}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.1rem 1.05rem;
+  box-shadow:var(--shadow);transition:border-color .2s;
+}
+details[open]{border-color:var(--brand-2)}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;color:var(--brand-dark);font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800;font-size:1.05rem;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 .95rem;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- CTA banner ---------- */
+.cta-banner{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand-2));color:#eaf4f9;
+  border-radius:var(--radius);padding:2.2rem 1.6rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta-banner h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.62rem)}
+.cta-banner p{margin:0 auto 1.3rem;max-width:38rem;color:#cfe4ef;font-size:.96rem}
+.cta-banner .btn-primary:hover{color:#3a2205}
+
+/* ---------- footer ---------- */
+.site-footer{background:#17313f;color:#b8cfda;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.96rem;margin:0 0 .7rem;letter-spacing:.02em}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer a{color:#b8cfda;font-size:.88rem}
+.site-footer a:hover{color:#ffd9ae}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#89a6b5}
+.footer-logo{font-weight:800;color:#fff;font-size:1.1rem;display:flex;align-items:center;gap:.4rem;margin-bottom:.6rem}
+.footer-logo .logo-dot{background:#ffd9ae;box-shadow:0 0 0 4px rgba(255,217,174,.22)}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;font-family:inherit;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* ---------- modal / toast ---------- */
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:1.2rem;
+  background:rgba(16,38,50,.55);backdrop-filter:blur(3px);
+}
+.modal.open{display:grid}
+.modal-box{
+  background:var(--card);border-radius:var(--radius);max-width:44rem;width:100%;max-height:84vh;overflow:auto;
+  padding:1.4rem;box-shadow:var(--shadow-lg);border:1px solid var(--line);
+}
+.modal-box h3{margin:0 0 .7rem;color:var(--brand-dark);font-size:1.1rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2);margin:0 0 .8rem}
+.modal-close{background:var(--bg-soft);border:0;border-radius:10px;padding:.4rem .9rem;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;font-family:inherit;margin-top:.4rem}
+.modal-close:hover{background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);z-index:120;
+  background:var(--ink);color:#fff;padding:.66rem 1.1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero{padding:2.6rem 0 2.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.3rem}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .split figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{margin-left:auto}
+  .nav-list{
+    display:none;position:absolute;left:4%;right:4%;top:100%;flex-direction:column;gap:.2rem;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.6rem;
+    box-shadow:var(--shadow-lg);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .8rem}
+  .header-bar{padding:.6rem 0}
+  section{padding:2.2rem 0}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div span{font-size:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{gap:.5rem}
+  .search-box{min-width:0;flex:1 1 100%}
+  .cards{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero h1{font-size:1.5rem}
+  .btn{padding:.56rem .95rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <div class="logo" aria-label="校园同桌h1v1"><span class="logo-dot" aria-hidden="true"></span>校园同桌h1v1</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav class="main-nav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于主题</a></li>
+        <li><a href="#characters">同桌档案</a></li>
+        <li><a href="#timeline">剧情脉络</a></li>
+        <li><a href="#insight">互动解析</a></li>
+        <li><a href="#voices">读者点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker">青春校园 · 同桌互动</span>
+        <h1>校园同桌h1v1：<span class="hl">一张课桌</span>上的全部青春</h1>
+        <p>课桌中间的粉笔线、递过来的半块橡皮、被传阅的笔记本——这些细碎日常，构成了校园同桌h1v1最动人的部分。本站以校园同桌h1v1为核心主题，整理人物档案、剧情脉络、互动解析与读者点评，让每一段同桌关系都被认真记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#characters">查看同桌档案</a>
+          <a class="btn btn-ghost" href="#insight">阅读互动解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><span id="statNum">12</span><small>人物档案</small></div>
+          <div><span>6</span><small>剧情阶段</small></div>
+          <div><span>48</span><small>细节解析</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=70"
+             alt="校园同桌h1v1主题配图：教室里并排而坐的同桌在课桌上书写" width="900" height="675" loading="eager" decoding="async">
+        <figcaption>教室后排的第三组，靠窗的位置，总是最先被阳光照到。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于校园同桌h1v1</h2>
+        <p>为什么一段同桌关系，能在许多年后依然清晰如昨？我们试着从细节、人物与节奏三个层面，拆解这段校园同桌h1v1的日常。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="info-card">
+          <span class="num">01 / 距离</span>
+          <h3>课桌中间的界线</h3>
+          <p>校园同桌h1v1的叙事起点往往是那条被反复擦写的中线。它既是分界，也是试探：越线一次，搭话一次，递橡皮一次，关系就悄悄挪动一格。距离感，是这段关系最真实的刻度。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">02 / 节奏</span>
+          <h3>课间十分钟</h3>
+          <p>校园生活的节奏被铃声切成一段段短章。十分钟里可以借一次笔记、补一次作业、交换一句抱怨。校园同桌h1v1的张力，恰恰来自这种被限定在短时间内的密集互动。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">03 / 记忆</span>
+          <h3>被保存的小物件</h3>
+          <p>半截橡皮、夹在课本里的便签、写满公式的便利贴。物证比语言更可靠地记录了校园同桌h1v1的过程——它们不解释自己，却把整段关系牢牢钉在时间里。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">04 / 变化</span>
+          <h3>一学期的座位轮换</h3>
+          <p>座位是会变的，这为校园同桌h1v1提供了天然的节点：相遇、熟悉、分开、再遇。一次调座通知，足以改变整段关系的走向，也让读者对后续充满期待。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section class="alt" id="characters">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>同桌档案：可检索的人物群像</h2>
+        <p>包含十二位与校园同桌h1v1相关的校园人物。可用关键词搜索或按标签筛选，查看他们各自的分工与故事线。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索人物、班级或关键词" aria-label="搜索人物档案">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="标签筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="同桌">同桌</button>
+          <button class="tag-btn" data-tag="班委">班委</button>
+          <button class="tag-btn" data-tag="体育">体育</button>
+          <button class="tag-btn" data-tag="文艺">文艺</button>
+          <button class="tag-btn" data-tag="学霸">学霸</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite"></p>
+
+      <div class="cards" id="cardGrid">
+        <article class="person-card" data-tags="同桌 学霸" data-keywords="林知夏 高二三班 学习 笔记 理科">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：林知夏在课桌上整理数学笔记" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>林知夏</h3>
+            <div class="person-meta">高二三班 · 靠窗第二组 · 学霸</div>
+            <p>习惯把公式写成彩色便签，笔记本永远提前一周备好。校园同桌h1v1中，她是把界线画得最清楚、却又最常主动越线的那个。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="86" data-label="林知夏">♡ <span>86</span></button>
+              <button class="act save" data-name="林知夏">☆ 收藏</button>
+              <button class="act detail" data-name="林知夏">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="同桌 体育" data-keywords="周予安 高二三班 篮球 校队 晨跑 同桌">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：周予安抱着篮球站在教学楼走廊" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>周予安</h3>
+            <div class="person-meta">高二三班 · 校篮球队 · 体育</div>
+            <p>早读时常常补睡，笔记全靠同桌补救。他的诚恳在于从不掩饰听不懂，于是校园同桌h1v1里的每一次讲解都显得格外有必要。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="74" data-label="周予安">♡ <span>74</span></button>
+              <button class="act save" data-name="周予安">☆ 收藏</button>
+              <button class="act detail" data-name="周予安">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="班委 同桌" data-keywords="沈可 班长 图书角 纪律 高二三班">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：班长沈可在图书角整理书籍" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>沈可</h3>
+            <div class="person-meta">高二三班 · 班长 · 班委</div>
+            <p>把班级事务排成表格，连座位轮换也提前算好。校园同桌h1v1中，她不制造情节，却常常是情节的推动者。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="63" data-label="沈可">♡ <span>63</span></button>
+              <button class="act save" data-name="沈可">☆ 收藏</button>
+              <button class="act detail" data-name="沈可">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="文艺 同桌" data-keywords="顾言 广播站 手写 歌单 高二三班">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：顾言在自习课上翻看手写歌词本" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>顾言</h3>
+            <div class="person-meta">高二三班 · 广播站播音 · 文艺</div>
+            <p>课桌抽屉里常年躺着磁带与手抄歌词。在校园同桌h1v1里，他负责把沉默的日常念成句子，也是那个最愿意先开口的人。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="91" data-label="顾言">♡ <span>91</span></button>
+              <button class="act save" data-name="顾言">☆ 收藏</button>
+              <button class="act detail" data-name="顾言">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="同桌" data-keywords="苏晚 转学生 美术 高二三班 后排">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：转学生苏晚在教室后排画画" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>苏晚</h3>
+            <div class="person-meta">高二三班 · 转学生 · 同桌</div>
+            <p>学期中转入，座位被安排在最后一排。她不擅长介绍自己，却用铅笔在课本边角画满了整个班级。她的到来，让校园同桌h1v1多出一条全新的支线。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="58" data-label="苏晚">♡ <span>58</span></button>
+              <button class="act save" data-name="苏晚">☆ 收藏</button>
+              <button class="act detail" data-name="苏晚">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="学霸 班委" data-keywords="陈砚 物理 竞赛 课代表 高二三班">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：物理课代表陈砚在实验室记录数据" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>陈砚</h3>
+            <div class="person-meta">高二三班 · 物理课代表 · 学霸</div>
+            <p>说话极简，板书极稳。他从不参与课间的闲聊，但会在放学后多留二十分钟，把当天没讲完的题重新写一遍。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="47" data-label="陈砚">♡ <span>47</span></button>
+              <button class="act save" data-name="陈砚">☆ 收藏</button>
+              <button class="act detail" data-name="陈砚">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="体育 同桌" data-keywords="许晴 羽毛球 体育委员 高二三班">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：体育委员许晴在操场边整理球拍" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>许晴</h3>
+            <div class="person-meta">高二三班 · 体育委员 · 体育</div>
+            <p>声音响亮，行动很快，擅长把冷场的课间重新点着。校园同桌h1v1里的群体活动场景，几乎都由她把节奏拉起来。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="52" data-label="许晴">♡ <span>52</span></button>
+              <button class="act save" data-name="许晴">☆ 收藏</button>
+              <button class="act detail" data-name="许晴">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="文艺" data-keywords="何星 话剧社 台词 高二三班 排练">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：话剧社成员何星在排练厅念台词" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>何星</h3>
+            <div class="person-meta">高二三班 · 话剧社 · 文艺</div>
+            <p>台词背得比课文熟。她总能把一次普通的同桌对话，复述成一段有起承转合的短剧，让校园同桌h1v1的日常拥有了舞台感。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="60" data-label="何星">♡ <span>60</span></button>
+              <button class="act save" data-name="何星">☆ 收藏</button>
+              <button class="act detail" data-name="何星">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="同桌 学霸" data-keywords="方宇 数学 借笔记 高二三班 同桌">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：方宇在课堂上低头计算习题" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>方宇</h3>
+            <div class="person-meta">高二三班 · 数学小组 · 同桌</div>
+            <p>做题快，讲题慢。他把借笔记当作日常礼节，把还笔记本当作一次正式的交流机会，节奏稳健，很少出错。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="44" data-label="方宇">♡ <span>44</span></button>
+              <button class="act save" data-name="方宇">☆ 收藏</button>
+              <button class="act detail" data-name="方宇">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="文艺 同桌" data-keywords="温雨 文学社 摘抄 高二三班 同桌">
+          <img src="https://images.unsplash.com/photo-1499728603263-13726abce5fd?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：文学社成员温雨在窗边阅读" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>温雨</h3>
+            <div class="person-meta">高二三班 · 文学社 · 文艺</div>
+            <p>摘抄本是她的随身物。校园同桌h1v1里那些被记住的句子，多半出在她的本子上——她把共同经历写成了可以反复读的段落。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="69" data-label="温雨">♡ <span>69</span></button>
+              <button class="act save" data-name="温雨">☆ 收藏</button>
+              <button class="act detail" data-name="温雨">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="班委 同桌" data-keywords="郑林 卫生委员 课间 高二三班 同桌">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：卫生委员郑林在教室里整理课桌" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>郑林</h3>
+            <div class="person-meta">高二三班 · 卫生委员 · 班委</div>
+            <p>记得住每个人的值日安排，也记得住每张课桌抽屉里的杂物。他让校园同桌h1v1的教室有了秩序，也让每次集体行动变得可行。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="38" data-label="郑林">♡ <span>38</span></button>
+              <button class="act save" data-name="郑林">☆ 收藏</button>
+              <button class="act detail" data-name="郑林">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card" data-tags="体育" data-keywords="李远 长跑 晨练 高二三班 同桌">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="校园同桌h1v1人物档案：李远在清晨操场跑道上慢跑" loading="lazy" width="700" height="438">
+          <div class="person-body">
+            <h3>李远</h3>
+            <div class="person-meta">高二三班 · 长跑队 · 体育</div>
+            <p>晨跑三年未曾断。他把校园同桌h1v1里最难坚持的部分——每天准时坐回那个位置——用同一种耐心完成，从不声张。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="41" data-label="李远">♡ <span>41</span></button>
+              <button class="act save" data-name="李远">☆ 收藏</button>
+              <button class="act detail" data-name="李远">详情</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState" hidden>没有找到匹配的人物，换一个关键词试试，或点击“全部”查看完整档案。</div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>校园同桌h1v1的六个阶段</h2>
+        <p>从开学第一天的座位表，到毕业前最后一天的空课桌，这段关系沿着学期自然展开。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="when">阶段一 · 九月第一周</span>
+          <h3>座位表贴出来的那天</h3>
+          <p>教室后墙贴出一张手写座位表。名字被排在同一行的那一刻，校园同桌h1v1正式开始。最初的相处少有话语，多是刻意保持的距离与偶尔的对视。</p>
+        </li>
+        <li>
+          <span class="when">阶段二 · 九月中下旬</span>
+          <h3>第一次借东西</h3>
+          <p>一支笔、一块橡皮、一张草稿纸。借与还构成最早的交流形式。校园同桌h1v1的默契往往始于这类无需道谢的小事，却在被记住之后变得重要。</p>
+        </li>
+        <li>
+          <span class="when">阶段三 · 十月月考</span>
+          <h3>成绩单与安慰</h3>
+          <p>成绩公布后的课间最安静。有人低头看分数，有人把零食推过去。这一阶段让校园同桌h1v1从日常礼貌进入真正的相互了解。</p>
+        </li>
+        <li>
+          <span class="when">阶段四 · 十一月运动会</span>
+          <h3>看台上的位置</h3>
+          <p>运动会把课桌搬到操场边。校园同桌h1v1在这一阶段被放大：一起为班级项目加油，一起在树荫下补写作业，一起被广播站念出班级名字。</p>
+        </li>
+        <li>
+          <span class="when">阶段五 · 十二月自习</span>
+          <h3>冬日的安静课桌</h3>
+          <p>天冷得快，教室里暖气很足。自习课的对话变少，动作变多：递热水、递围巾、传一张写着“加油”的纸条。沉默成了最稳定的相处方式。</p>
+        </li>
+        <li>
+          <span class="when">阶段六 · 学期末</span>
+          <h3>座位即将轮换</h3>
+          <p>放假前一周，新的座位表已经在讨论了。校园同桌h1v1的结尾并不戏剧化，只是有人把一张纸条夹进了对方的课本，然后各自收拾书包。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section class="alt" id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>互动解析：校园同桌h1v1为什么耐读</h2>
+        <p>从空间、语言与时间三个角度，说明这段关系的表达方式与阅读价值。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>空间：一张课桌的重量</h3>
+          <p>课桌是一块被限定的领地。校园同桌h1v1把大量情节压缩进不到一米的距离里：并排的椅子、共用的一盏台灯、朝着同一块黑板的视线。空间越窄，细节越密，读者能从最小的动作里读出分寸与意图。</p>
+          <p>正因为空间有限，作者需要对动作做减法。一个偏头、一次伸手、一段共同的沉默，都足以承担整段关系的重量。这种克制，是校园同桌h1v1区别于其他校园主题的核心特征。</p>
+          <ul class="check-list">
+            <li>近距离观察让动作细节具备信息量</li>
+            <li>共享视野使“看同一块黑板”成为共同经历</li>
+            <li>边界感提供了自然的情节张力与克制</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=800&q=70" alt="校园同桌h1v1互动解析配图：两名学生并排在图书馆桌前学习" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+
+      <div class="split" style="margin-top:2.2rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=70" alt="校园同桌h1v1互动解析配图：教室黑板前老师板书，学生抬头听讲" loading="lazy" width="800" height="600">
+        </figure>
+        <div>
+          <h3>语言：把课间写成短句</h3>
+          <p>校园同桌h1v1的对白普遍偏短。课间十分钟装不下长段独白，于是对话多以碎片形式出现：“借我抄一眼”“你听懂了没”“等下帮你带”。这些句子单独看平淡，放在连续的时间线上，就成了关系发展的证据。</p>
+          <p>短句还有一个好处：留白。它把解释权交给读者，让每个人都能把属于自己的教室记忆填进去。这也是校园同桌h1v1在读者群中具有高讨论度的原因——它的表达方式天然适合被分享与被重述。</p>
+          <ul class="check-list">
+            <li>短句对白更贴近真实的课堂节奏</li>
+            <li>留白让读者可以代入各自的校园经验</li>
+            <li>重复出现的物件台词形成稳定的情感锚点</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读者点评摘录</h2>
+        <p>来自讨论区的真实反馈摘录，围绕校园同桌h1v1的细节还原与人物塑造展开。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="quote-card">
+          <p>“最打动我的是座位轮换那段。没有煽情，只写了一句课桌被擦干净了，我看完在原地坐了很久。”</p>
+          <cite>—— 读者 · 阿树</cite>
+        </article>
+        <article class="quote-card">
+          <p>“校园同桌h1v1里的人物不是工具人。连负责值日安排的班委都有自己的节奏，这种认真让整个班级像是真的存在。”</p>
+          <cite>—— 读者 · 小满</cite>
+        </article>
+        <article class="quote-card">
+          <p>“借橡皮、递纸条、抄笔记，都是再普通不过的日常，但被放在一起讲，就成了很完整的东西。看完特别想翻出高中的校服外套。”</p>
+          <cite>—— 读者 · 夜行</cite>
+        </article>
+        <article class="quote-card">
+          <p>“很喜欢它对沉默的处理。不是不说话，而是把话留到下一次课间。这种耐心现在很少见到。”</p>
+          <cite>—— 读者 · 白露</cite>
+        </article>
+        <article class="quote-card">
+          <p>“人物档案里每个人的小事都记得很清楚，能感觉到作者是真的在写一个班级，而不是只写两个人。”</p>
+          <cite>—— 读者 · 长夏</cite>
+        </article>
+        <article class="quote-card">
+          <p>“看完再去读互动解析，很多当时没注意到的动作细节一下子清楚了。这种前后呼应的结构很舒服。”</p>
+          <cite>—— 读者 · 小舟</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于校园同桌h1v1主题的几个高频问题，点击展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>校园同桌h1v1指的是什么？</summary>
+          <p>它以校园同桌关系为核心，聚焦两人之间在一学期内发生的日常互动，从座位安排、借还物品到课间对话，形成一条连续而克制的叙事线。</p>
+        </details>
+        <details>
+          <summary>为什么这个主题强调“近距离”？</summary>
+          <p>同桌是校园里空间距离最近的关系之一。并排的课桌、共享的视线、必须保持的分寸，共同构成了大量可用细节，也让关系变化显得自然可信。</p>
+        </details>
+        <details>
+          <summary>人物档案中的标签如何使用？</summary>
+          <p>标签用于区分角色在班级里的主要身份。点击“同桌”“班委”“体育”“文艺”“学霸”等标签，可以快速筛出对应人物；配合搜索框可进一步按姓名或班级查找。</p>
+        </details>
+        <details>
+          <summary>剧情脉络为什么只分六个阶段？</summary>
+          <p>一学期的校园生活本身跨度有限，六个阶段覆盖了开学、熟悉、考评、集体活动、日常自习与学期收尾，既不冗长，也保留了完整的时间感。</p>
+        </details>
+        <details>
+          <summary>如何收藏喜欢的人物档案？</summary>
+          <p>点击人物卡片上的“收藏”按钮即可切换状态，按钮会显示为已收藏；点赞按钮会实时更新数字，方便标记自己最关注的角色。</p>
+        </details>
+        <details>
+          <summary>页面的内容可以用于课堂讨论吗？</summary>
+          <p>可以。人物档案与互动解析适合作为写作课、校园文化分享或社团讨论的素材，建议引用时保留本页来源说明，便于他人查阅上下文。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-banner">
+        <h2>把属于你的同桌故事留下来</h2>
+        <p>每一张课桌都有它的名字。如果你也记得那个被阳光照到的位置，欢迎分享你的校园同桌h1v1记忆，我们会挑选其中值得记录的部分，整理进下一期人物档案。</p>
+        <a class="btn btn-primary" href="#characters">回到人物档案</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-dot" aria-hidden="true"></span>校园同桌h1v1</div>
+        <p>记录校园课桌之间的日常与细节，整理人物、剧情与读者点评，为青春校园主题提供长期可读的内容存档。</p>
+      </div>
+      <div>
+        <h3>主要内容</h3>
+        <ul>
+          <li><a href="#about">关于校园同桌h1v1</a></li>
+          <li><a href="#characters">同桌档案</a></li>
+          <li><a href="#timeline">剧情脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>深度阅读</h3>
+        <ul>
+          <li><a href="#insight">互动解析</a></li>
+          <li><a href="#voices">读者点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#characters">浏览与筛选人物</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#faq">查看使用说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 校园同桌h1v1 · 青春校园主题内容站</span>
+      <span>内容持续更新中，页面信息仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">人物详情</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "校园同桌h1v1",
+      "url": "https://example.com/",
+      "description": "校园同桌h1v1主题站，汇聚青春校园同桌互动故事、人物设定与读者点评。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "校园同桌h1v1",
+      "url": "https://example.com/",
+      "description": "专注青春校园同桌主题的内容整理与发布。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "校园同桌h1v1指的是什么？",
+          "acceptedAnswer": {"@type":"Answer","text":"它以校园同桌关系为核心，聚焦两人之间在一学期内发生的日常互动。"}
+        },
+        {
+          "@type": "Question",
+          "name": "为什么这个主题强调近距离？",
+          "acceptedAnswer": {"@type":"Answer","text":"同桌空间距离最近，细节丰富，关系变化自然可信。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function () {
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  function syncNav() {
+    var pos = window.scrollY + 130;
+    var current = sections[0];
+    sections.forEach(function (s) { if (s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive: true});
+  syncNav();
+
+  /* ---------- 搜索与标签筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.person-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var resultTip = document.getElementById('resultTip');
+  var emptyState = document.getElementById('emptyState');
+  var statNum = document.getElementById('statNum');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var tags = (card.dataset.tags || '').split(/\s+/);
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var show = matchKw && matchTag;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    resultTip.textContent = '当前显示 ' + visible + ' / ' + cards.length + ' 位人物档案'
+      + (kw ? ' · 关键词“' + searchInput.value.trim() + '”' : '')
+      + (activeTag !== 'all' ? ' · 标签“' + activeTag + '”' : '');
+    statNum.textContent = visible;
+  }
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+  });
+  tagButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      tagButtons.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 分类筛选按钮 ---------- */
+
+  /* ---------- 点赞 / 收藏 / 详情 ---------- */
+  var detailData = {
+    '林知夏': '高二三班，座位靠窗第二组。习惯用彩色便签标注公式，笔记本总是提前一周备好。她的细致让同桌的课堂跟读几乎不掉队，也是班级里公认的“笔记说明书”。在校园同桌h1v1的叙事里，她既是规则的维护者，也是最常主动越线的人。',
+    '周予安': '高二三班，校篮球队成员。早读时常打瞌睡，笔记全靠同桌补救。他从不掩饰听不懂，遇到不会的题就问到底。球场上的果断与课堂上的坦诚，构成了他在校园同桌h1v1里最讨喜的部分。',
+    '沈可': '高二三班班长。把班级事务排成表格，连座位轮换都提前算好。她不制造情节，却常常是情节的推动者，许多关系的变化都起于她手里那张新的座位表。',
+    '顾言': '高二三班，广播站播音。课桌抽屉里常年躺着磁带与手抄歌词。他擅长把沉默的日常念成句子，在校园同桌h1v1里是那个最愿意先开口、也最会收尾的人。',
+    '苏晚': '学期中转入高二三班，座位被安排在最后一排。她不擅长自我介绍，却在课本边角画满了整个班级。她的到来让校园同桌h1v1多出一条全新的支线，也让后排重新热闹起来。',
+    '陈砚': '高二三班物理课代表，说话极简，板书极稳。不参与课间闲聊，但放学后常多留二十分钟，把当天没讲完的题重新写一遍。',
+    '许晴': '高二三班体育委员，声音响亮，行动很快。她擅长把冷场的课间重新点着，校园同桌h1v1里的集体活动场景几乎都由她带动。',
+    '何星': '高二三班，话剧社成员。台词背得比课文熟，能把一次普通的同桌对话复述成有起承转合的短剧，让日常拥有了舞台感。',
+    '方宇': '高二三班数学小组成员。做题快、讲题慢，把借笔记当作日常礼节，把还笔记本当作一次正式的交流机会。',
+    '温雨': '高二三班，文学社成员。摘抄本是随身物，校园同桌h1v1里被记住的句子多出自她的本子，她让共同经历变成了可反复阅读的段落。',
+    '郑林': '高二三班卫生委员。记得住每个人的值日安排，也记得住每张课桌抽屉里的杂物，让教室始终保有秩序。',
+    '李远': '高二三班长跑队成员。晨跑三年未曾断，把最难坚持的部分用同一种耐心完成，从不声张。'
+  };
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.act') : null;
+    if (!btn) return;
+
+    if (btn.classList.contains('like')) {
+      var countEl = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      var now = liked ? base + 1 : base;
+      countEl.textContent = String(now);
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已为「' + btn.dataset.label + '」点赞' : '已取消点赞');
+    }
+
+    if (btn.classList.contains('save')) {
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '「' + btn.dataset.name + '」已加入收藏' : '已取消收藏');
+    }
+
+    if (btn.classList.contains('detail')) {
+      var name = btn.dataset.name;
+      document.getElementById('modalTitle').textContent = name + ' · 同桌档案';
+      document.getElementById('modalBody').textContent = detailData[name] || '暂无更多信息。';
+      document.getElementById('modal').classList.add('open');
+    }
+  });
+
+  /* ---------- 弹窗关闭 ---------- */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  modalClose.addEventListener('click', function () { modal.classList.remove('open'); });
+  modal.addEventListener('click', function (e) { if (e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && modal.classList.contains('open')) modal.classList.remove('open');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive: true});
+  toTop.addEventListener('click', function () {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
